@@ -15,7 +15,7 @@ while main.window.running:
 main.draw.drawRect(window, 100, 100, 400, 400, main.color.BLUE)
 ```
 
-## Create entity (Work in progess, I don't know if it will work)
+## Create entity (being worked on)
 ```python
 entity = main.body.Entity("rigid", window, 100, 100, 50, 50)
 ```
