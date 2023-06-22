@@ -1,7 +1,9 @@
+## Using colors
 Our engine has some build in predefined colors so it's a bit easier for you with colors, to acess the colors you run:
 ```python
 main.color.WHITE
 ```
+## All colors
 The color name is always in capital letters. Here are all predefined colors:
 ```python
 BLUE = (0, 0, 255, 255)
@@ -27,6 +29,7 @@ NAVY = (0, 0, 128, 255)
 MAROON = (128, 0, 0, 255)
 INDIGO = (75, 0, 130, 255)
 ```
+## Custom color
 If you want your own color, you just give your function a tuple argument with RGBA colors, here is an example:
 ```python
 main.draw.drawRect(window, 100, 100, 400, 400, (255, 255, 255, 0))
