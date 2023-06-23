@@ -13,6 +13,12 @@ while main.window.running(window):
 
 ```
 
+## Set Background color
+If you want to set a background color, you use this function before all draw functions:
+```python
+main.draw.setBackgroundColor(window, main.color.WHITE)
+```
+
 ## Draw square (rectangle)
 If you just want to draw a rectangle to test or to use it for your game/app:
 ```python
