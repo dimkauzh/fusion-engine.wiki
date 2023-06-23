@@ -1,15 +1,20 @@
 ## Create window
+To create a window were thing are draw, then you need to use this:
 ```python
 window = main.window.newWindow("Example: 1", 800, 600)
 ```
+
 ## Start loop
+In a loop you can draw things and it will run with the FPS that is setup. To start a loop:
 ```python
 while main.window.running(window):
 
    # Your own loop things
 
 ```
+
 ## Draw square (rectangle)
+If you just want to draw a rectangle to test or to use it for your game/app:
 ```python
 main.draw.drawRect(window, 100, 100, 400, 400, main.color.BLUE)
 ```
@@ -26,11 +31,14 @@ main.image.drawImage(image)
 ```
 
 ## Create entity (being worked on)
+If you want a player or an enemy or some moving object in your game, you can use an entity, thats an object that does some physics for you
+and helps you manage things in your game:
 ```python
 entity = main.body.Entity("rigid", window, 100, 100, 50, 50)
 ```
 
 ## Quit
+To quit the application, you run this command on the end of your code:
 ```python
 main.quit(window)
 ```
