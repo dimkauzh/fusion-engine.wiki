@@ -12,3 +12,7 @@ import sys
 sys.path.append(os.getcwd())
 from engine import main as engine
 ```
+And after that you need to create a object of our engine to run functions of it:
+```python
+main = engine.Main()
+```
