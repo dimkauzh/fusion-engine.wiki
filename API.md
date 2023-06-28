@@ -10,6 +10,7 @@ In a loop you can draw things and it will run with the FPS that is setup. To sta
 while main.window.running(window):
 
    # Your own loop things
+   pass
 
 ```
 
