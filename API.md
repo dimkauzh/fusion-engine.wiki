@@ -20,6 +20,12 @@ If you want to set a background color, you use this function before all draw fun
 main.draw.setBackgroundColor(window, main.color.WHITE)
 ```
 
+## DeltaTime
+if you want to access delta time, you use this:
+```python
+main.window.DELTATIME
+```
+
 ## Draw square (rectangle)
 If you just want to draw a rectangle to test or to use it for your game/app:
 ```python
