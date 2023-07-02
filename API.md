@@ -26,7 +26,7 @@ if you want to access delta time, you use this:
 main.window.DELTATIME
 ```
 
-## Draw square (rectangle)
+## Draw rectangle
 If you just want to draw a rectangle to test or to use it for your game/app:
 ```python
 main.draw.drawRect(window, 100, 100, 400, 400, main.color.BLUE)
@@ -50,6 +50,12 @@ and helps you manage things in your game:
 entity = main.body.Entity("rigid", window, 100, 100, 50, 50)
 ```
 
+## Keyboard input
+if you need keyboard input, then use this if statement with your own key (see key tab for all key names):
+```python
+ if main.event.keyDown(main.keys.KEY_a, window):
+     print("Key A pressed")
+```
 ## Quit
 To quit the application, you run this command on the end of your code:
 ```python
