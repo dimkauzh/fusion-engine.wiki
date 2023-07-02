@@ -5,14 +5,15 @@ Because Fusion Engine is under development, this wiki won't be updated a lot or 
 
 ## Using it for your project
 
-For now this engine is still in development, so to use it in your own project, you put the engine folder in the src directory into your project and access functionality using this:
+To install it run this:
+```bash
+  pip install fusion-engine
+```
+Then import:
 ```python
-import os
-import sys
-sys.path.append(os.getcwd())
-from engine import main as engine
+  import fusionengine as engine
 ```
 And after that you need to create a object of our engine to run functions of it:
 ```python
-main = engine.Main()
+  main = engine.Main()
 ```
