@@ -28,6 +28,18 @@ TEAL = (0, 128, 128, 255)
 NAVY = (0, 0, 128, 255)
 MAROON = (128, 0, 0, 255)
 INDIGO = (75, 0, 130, 255)
+TURQUOISE = (64, 224, 208, 255)
+VIOLET = (238, 130, 238, 255)
+AQUA = (0, 255, 255, 255)
+TAN = (210, 180, 140, 255)
+BEIGE = (245, 245, 220, 255)
+IVORY = (255, 255, 240, 255)
+LAVENDER = (230, 230, 250, 255)
+MINT = (189, 252, 201, 255)
+SALMON = (250, 128, 114, 255)
+SCARLET = (255, 36, 0, 255)
+TEAL = (0, 128, 128, 255)
+TOMATO = (255, 99, 71, 255)
 ```
 ## Custom color
 If you want your own color, you just give your function a tuple argument with RGBA colors, here is an example:
