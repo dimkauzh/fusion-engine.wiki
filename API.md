@@ -1,7 +1,7 @@
 ## Create window
 To create a window were thing are draw, then you need to use this:
 ```python
-window = main.window.newWindow("Example: 1", 800, 600)
+window = main.window.new_window("Example: 1", 800, 600)
 ```
 
 ## Start loop
@@ -28,7 +28,7 @@ There is basically no difference, they all are doing the same thing, you use wha
 ## Set Background color
 If you want to set a background color, you use this function before all draw functions:
 ```python
-main.draw.setBackgroundColor(window, main.color.WHITE)
+main.draw.set_background_color(window, main.color.WHITE)
 ```
 
 ## DeltaTime
@@ -40,18 +40,18 @@ main.window.DELTATIME
 ## Draw rectangle
 If you just want to draw a rectangle to test or to use it for your game/app:
 ```python
-main.draw.drawRect(window, 100, 100, 400, 400, main.color.BLUE)
+main.draw.draw_rect(window, 100, 100, 400, 400, main.color.BLUE)
 ```
 
 ## Draw image
 You first need to create a variable with your image and image data:
 ```python
-image = main.image.openImage(window, main.DEBUGIMAGE, 100, 100, 400, 400)
+image = main.image.open_image(window, main.DEBUGIMAGE, 100, 100, 400, 400)
 ```
 main.DEBUGIMAGE is an image that is included with the engine, so you can use it freely.
 Then you need to render it (In the best situation this will happen in your loop):
 ```python
-main.image.drawImage(image)
+main.image.draw_image(image)
 ```
 
 ## Create entity (being worked on)
@@ -64,7 +64,7 @@ entity = main.body.Entity("rigid", window, 100, 100, 50, 50)
 ## Keyboard input
 if you need keyboard input, then use this if statement with your own key (see key tab for all key names):
 ```python
- if main.event.keyDown(main.keys.KEY_a, window):
+ if main.event.key_down(main.keys.KEY_a, window):
      print("Key A pressed")
 ```
 ## Quit
