@@ -5,7 +5,17 @@ window = main.window.newWindow("Example: 1", 800, 600)
 ```
 
 ## Start loop
-In a loop you can draw things and it will run with the FPS that is setup. To start a loop:
+In a loop you can draw things and it will run with the FPS that is setup. To start a loop, you have two choices:
+
+Choice 1:
+```python
+@main.window.loop
+def loop():
+    # Your own loop things
+    pass
+```
+
+Choice 2:
 ```python
 while main.window.running(window):
 
@@ -13,6 +23,7 @@ while main.window.running(window):
    pass
 
 ```
+There is basically no difference, they all are doing the same thing, you use what you prefer. In our examples we use choice 1.
 
 ## Set Background color
 If you want to set a background color, you use this function before all draw functions:
